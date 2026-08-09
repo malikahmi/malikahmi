@@ -1,16 +1,14 @@
-## Hi there 👋
+git clone https://github.com/malikahmi/malikahmi.git
+cd malikahmi
 
-<!--
-**malikahmi/malikahmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# remove the zip that got uploaded as a raw blob
+git rm --cached "malikahmi-github-profile (1).zip"
+rm "malikahmi-github-profile (1).zip"
 
-Here are some ideas to get you started:
+# unzip the package I gave you into the repo root, overwriting README.md
+unzip -o ~/Downloads/malikahmi-github-profile.zip -d /tmp/extracted
+cp -r /tmp/extracted/profile-repo/. .
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+git add -A
+git commit -m "init: self-generating profile"
+git push
